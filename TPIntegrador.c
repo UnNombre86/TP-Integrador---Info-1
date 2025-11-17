@@ -1,3 +1,5 @@
+//  https://t.me/TPI_konig_bot
+//  https://github.com/UnNombre86/TP-Integrador---Info-1
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
